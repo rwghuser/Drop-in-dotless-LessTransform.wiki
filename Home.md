@@ -1,0 +1,12 @@
+Welcome to the Drop-in-dotless-LessTransform wiki!
+
+This project really is more of a gist, but I wanted the practice working on github git projects.
+
+Most of the information basically came from these two articles:
+
+(bundling and minification)
+https://msdn.microsoft.com/magazine/dn451436
+
+(less)
+https://msdn.microsoft.com/en-us/magazine/dn463774.aspx
+
